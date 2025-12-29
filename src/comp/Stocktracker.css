@@ -1,0 +1,61 @@
+.stock-container{
+    background-color: #1a1a1a;
+    color:white;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding-top:50px;
+    font-family: sans-serif;
+}
+.search-box {
+    margin-bottom: 30px;
+    display: flex;
+    gap: 10px;
+}
+.stock-input {
+    padding: 12px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    border: none;
+    width: 200px;
+    text-transform: uppercase; 
+}
+.search-btn{
+    background-color:#3498db;
+    color:white;
+    border:none;
+    padding:12px 25px;
+    font-size:1.1rem;
+    border-radius:5px;
+    cursor:pointer;
+    font-weight:bold;
+}
+.result-card{
+    background-color:#2c3e50;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+    width:300px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.5);
+    animation:fadeIn 0.5s ease-in;
+}
+.symbol{
+    font-size:3rem;
+    font-weight: bold;
+    margin:0;
+}
+.price{
+    font-size:2.5rem;
+    margin:10px 0;
+}
+.positive{
+    color:#2ecc71;
+}
+.negative{
+    color:#e74c3c;
+}
+@keyframes fadeIn{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
